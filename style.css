@@ -1,0 +1,165 @@
+/* =========================================
+   1. الإعدادات العامة (لكل الصفحات)
+   ========================================= */
+:root {
+    --bg-main: #f4f4f4;      /* لون الخلفية الأساسي */
+    --text-main: #333;       /* لون النص */
+    --nav-bg: #2c3e50;       /* لون القائمة العلوي */
+    --accent: #e67e22;       /* اللون البرتقالي للتميز */
+    --card-bg: #ffffff;      /* لون خلفية الكروت */
+}
+
+/* تنسيق وضع التباين العالي (High Contrast) */
+body.high-contrast {
+    --bg-main: #000;
+    --text-main: #fff;
+    --nav-bg: #000;
+    --accent: #ffff00; 
+    --card-bg: #1a1a1a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+    margin: 0;
+    line-height: 1.6;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+.container { max-width: 1100px; margin: auto; padding: 0 20px; }
+
+/* =========================================
+   2. القائمة العلوية (Navbar) - تظهر في كل الصفحات
+   ========================================= */
+.navbar {
+    background-color: var(--nav-bg);
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: 0.4s;
+}
+
+.nav-flex { display: flex; justify-content: space-between; align-items: center; }
+
+.nav-links { display: flex; list-style: none; margin: 0; padding: 0; }
+
+.nav-links li { margin-left: 25px; } /* مسافة بين الروابط */
+
+.nav-links a { 
+    color: white; 
+    text-decoration: none; 
+    font-weight: bold; 
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--accent); } /* تغيير اللون عند مرور الماوس */
+
+/* =========================================
+   3. الصفحة الرئيسية (Hero Section)
+   ========================================= */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('imag.png') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h1 { font-size: 48px; margin-bottom: 20px; }
+
+.btn-main {
+    background-color: var(--accent);
+    color: white;
+    padding: 12px 35px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-main:hover { transform: scale(1.1); }
+
+/* =========================================
+   4. صفحات (الحزم والمرافق) - نظام الكروت
+   ========================================= */
+.section { padding: 60px 0; text-align: center; }
+
+.grid { 
+    display: flex; 
+    justify-content: center; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid #ddd;
+    padding: 30px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* تمييز الحزمة المختارة */
+.card.selected { 
+    border: 3px solid var(--accent); 
+    background-color: #fffaf5; 
+}
+
+.card h3 { color: var(--accent); margin-top: 0; }
+
+/* =========================================
+   5. صفحة اتصل بنا (النموذج / Form)
+   ========================================= */
+.bg-dark { background-color: var(--nav-bg); color: white; }
+
+.contact-form { 
+    max-width: 500px; 
+    margin: auto; 
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input, select, textarea { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 10px 0; 
+    border-radius: 5px; 
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* عشان العرض يكون دقيق */
+}
+
+button { 
+    width: 100%; 
+    background-color: var(--accent); 
+    color: white; 
+    padding: 15px; 
+    border: none; 
+    border-radius: 5px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    font-size: 16px;
+}
+
+/* =========================================
+   6. زر سهولة الاستخدام (Floating Button)
+   ========================================= */
+.accessibility-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: var(--accent);
+    color: white;
+    border: 2px solid white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}

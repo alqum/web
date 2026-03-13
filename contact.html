@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>احجز الآن - فندق الأوفياء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <div class="logo">🐕 فندق الأوفياء</div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="packages.html">الحزم</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section bg-dark">
+        <div class="container">
+            <h2 style="color: white;">نموذج الحجز السريع</h2>
+            <form id="proForm" class="contact-form">
+                <input type="text" id="uName" placeholder="اسمك الكريم" required>
+                <input type="text" id="dName" placeholder="اسم صديقك الأليف" required>
+                <select id="pType" style="width:100%; padding:12px; margin:10px 0; border-radius:5px;">
+                    <option value="gold">الحزمة الذهبية</option>
+                    <option value="silver">الحزمة الفضية</option>
+                </select>
+                <button type="submit">تأكيد الحجز</button>
+            </form>
+        </div>
+    </section>
+
+    <button class="accessibility-btn" onclick="toggleContrast()">👁️</button>
+    <script src="script.js"></script>
+</body>
+</html>

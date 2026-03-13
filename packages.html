@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>باقاتنا - فندق الأوفياء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <div class="logo">🐕 فندق الأوفياء</div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="packages.html">الحزم</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h2>باقات الاستضافة المتاحة</h2>
+            <div class="grid">
+                <div class="card" onclick="selectCard(this)">
+                    <h3>الحزمة المميزة</h3>
+                    <p>مشي 4 مرات، 4 أنشطة، عشب خاص، صور يومية، ومكافآت فاخرة.</p>
+                </div>
+                <div class="card" onclick="selectCard(this)">
+                    <h3>الحزمة الكلاسيكية</h3>
+                    <p>مشي 3 مرات، لعب داخلي، استرخاء تام، مع خدمات حلاقة وتنظيف.</p>
+                </div>
+                <div class="card" onclick="selectCard(this)">
+                    <h3>حزمة اليوم</h3>
+                    <p>مشي مرتين، لعب خارجي، مسار رشاقة، وتجربة حفر الرمل الممتعة.</p>
+                </div>
+            </div>
+            <div style="margin-top: 30px;">
+                <a href="contact.html" class="btn-main">انتقل للحجز الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <button class="accessibility-btn" onclick="toggleContrast()">👁️</button>
+    <script src="script.js"></script>
+</body>
+</html>
